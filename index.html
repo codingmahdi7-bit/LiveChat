@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020"><meta name="description" content="LiveChat - گفت‌وگوی آنلاین و سریع">
+  <title>LiveChat | گفت‌وگوی آنلاین</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <section id="welcome" class="welcome card">
+      <div class="brand"><div class="brand-icon">L</div><div><b>LiveChat</b><small>گفت‌وگو، بدون فاصله</small></div></div>
+      <div class="hero"><span class="eyebrow">REAL-TIME MESSENGER</span><h1>گفت‌وگوهایت را<br><em>زنده</em> نگه دار.</h1><p>یک اتاق بساز، دوستانت را دعوت کن و همین حالا گفتگو را شروع کن.</p></div>
+      <div class="entry-grid">
+        <form id="createForm" class="entry-box"><div class="entry-symbol">＋</div><h2>ساخت اتاق جدید</h2><p>یک اتاق خصوصی با کد اختصاصی بساز.</p><label for="createName">نام نمایشی</label><input id="createName" maxlength="24" placeholder="مثلاً مهدی" required><button class="primary" type="submit">ساخت اتاق <span>←</span></button></form>
+        <form id="joinForm" class="entry-box"><div class="entry-symbol">↗</div><h2>ورود به اتاق</h2><p>کد دعوتی که دریافت کردی وارد کن.</p><label for="joinName">نام نمایشی</label><input id="joinName" maxlength="24" placeholder="نام شما" required><label for="roomCode">کد اتاق</label><input id="roomCode" class="code-input" maxlength="6" placeholder="ABC123" required><button class="secondary" type="submit">ورود به گفتگو <span>←</span></button></form>
+      </div>
+      <div id="welcomeError" class="error" role="alert"></div><footer>ساخته‌شده با <b>LiveChat</b> · ارتباط ساده، تجربه بهتر</footer>
+    </section>
+    <section id="chat" class="chat-layout card hidden">
+      <aside class="sidebar"><div class="brand compact"><div class="brand-icon">L</div><div><b>LiveChat</b><small>فضای گفت‌وگوی شما</small></div></div><div class="room-card"><span>کد اتاق</span><div class="room-code-row"><strong id="activeCode">------</strong><button id="copyCode" title="کپی کد">▢</button></div><small>این کد را برای دوستانت بفرست</small></div><div class="members-head"><b>اعضای اتاق</b><span id="memberCount">0</span></div><div id="members" class="members"></div><div class="sidebar-bottom"><div class="secure-dot"></div><span>اتصال زنده برقرار است</span><button id="leaveBtn">خروج</button></div></aside>
+      <section class="conversation"><header class="chat-header"><div class="mobile-brand"><div class="brand-icon">L</div></div><div><h2>گفت‌وگوی گروهی</h2><p><span class="online-dot"></span><span id="headerStatus">در انتظار اتصال...</span></p></div><div class="header-room">ROOM <b id="headerCode">------</b></div></header><div id="messages" class="messages"><div class="empty-state"><div class="empty-icon">✦</div><b>شروع یک گفت‌وگوی تازه</b><p>اولین پیام را تو بفرست!</p></div></div><div id="typingLine" class="typing-line"></div><form id="messageForm" class="composer"><input id="messageInput" autocomplete="off" maxlength="1500" placeholder="پیامت را بنویس..." aria-label="متن پیام"><button type="submit" aria-label="ارسال پیام">➤</button></form><div class="composer-hint">برای ارسال پیام، Enter را بزن</div></section>
+    </section>
+  </main><script src="/app.js"></script>
+</body></html>
